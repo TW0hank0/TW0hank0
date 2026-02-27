@@ -1,4 +1,10 @@
-## Hi there 👋
+# TW0hank0的簡介
+
+我來自臺灣
+
+我使用的程式語言:
+- python
+- rust
 
 <!--
 **TW0hank0/TW0hank0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
