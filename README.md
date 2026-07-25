@@ -1,16 +1,8 @@
-# TW0hank0的簡介
+## TW0hank0
 
-我來自臺灣。
+我使用 python 及 rust 開發。
 
-使用的程式語言:
-- python
-- rust
-
-寫程式是我的興趣。
-
--- 2026/2/27 TW0hank0
-
-(⁠・⁠∀⁠・⁠)
+-- 2026/7/25 TW0hank0
 
 <!--
 **TW0hank0/TW0hank0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
