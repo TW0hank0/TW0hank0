@@ -1,8 +1,10 @@
-## TW0hank0
+### TW0hank0
 
-我使用 python 及 rust 開發。
+- From: Taiwan
+- Using: Rust and Python
+- Learning: GUI-framework
 
--- 2026/7/25 TW0hank0
+\-\- 2026/11/8 by TW0hank0
 
 <!--
 **TW0hank0/TW0hank0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
